@@ -1,0 +1,1 @@
+nodemon dependecy is added because server is crashing due to email domain limit hit error therefore we have nodemon
